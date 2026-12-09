@@ -13,7 +13,7 @@ I enjoy transforming ideas into functional, user-friendly digital experiences an
 
 - 📱 Flutter Mobile Application Development
 - 🤖 AI-Powered Application Development
-- 🌐 Modern Website Development
+- 🌐 Website Development
 - 💻 SaaS Development
 - 🔥 Firebase Integration & Backend Connectivity
 - 🎬 AI-Assisted Video Editing
