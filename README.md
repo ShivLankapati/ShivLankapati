@@ -45,6 +45,22 @@ An AI-powered marketing platform concept designed to help businesses, marketing 
 
 **Focus:** AI, SaaS, Web Development
 
+### 🏡 EstateAI – AI-Powered Real Estate Platform
+
+An AI-powered real estate platform designed to help property buyers, sellers, agents, and consultants discover properties through intelligent search and AI assistance.
+
+**Technologies:** Next.js, TypeScript, Tailwind CSS, Firebase/Supabase, Claude API
+
+**Key Features:**
+- AI-powered property recommendations
+- Smart property search and filters
+- AI property description generator
+- Property listings and detailed information
+- Admin dashboard and property management
+- User authentication and inquiry management
+
+**Focus:** AI, SaaS, Web Development, Real Estate Technology
+
 ---
 
 ## 🎯 My Goals
